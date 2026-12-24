@@ -16,8 +16,8 @@ const DATA = {
   ],
   about: {
     title: "About Me",
-    text: "Saya Saat ini merupakan mahasiswa semester 5 dengan program studi S-1 Teknik Komputer di Universitas Negeri Semarang yang memiliki berbagai pengalaman dalam Mengelola web, Aplikasi Android, Berorganisasi dan melakukan kegiatan bisnis. Saya memiliki pemahaman mengenai PHP, JavaScript, OOP, serta pengelolaan website dan database. Pernah mengembangkan website untuk instansi pendidikan melalui proyek kerja sama dengan klien. Saya memiliki ketertarikan untuk memperdalam kemampuan Web Development. Saya merupakan orang yang jujur dan bertanggung jawab dengan segala hal yang saya lakukan. Oleh karena itu, saya termotivasi untuk terus mengembangkan potensi dalam diri saya ke arah yang lebih profesional dengan berbagai kesempatan yang ada."   
-       },
+    text: "Saya saat ini merupakan mahasiswa semester 5 dengan program studi S-1 Teknik Komputer di Universitas Negeri Semarang yang memiliki berbagai pengalaman dalam mengelola web, aplikasi Android, berorganisasi, dan melakukan kegiatan bisnis. Saya memiliki pemahaman mengenai PHP, JavaScript, OOP, serta pengelolaan website dan database. Pernah mengembangkan website untuk instansi pendidikan melalui proyek kerja sama dengan klien. Saya memiliki ketertarikan untuk memperdalam kemampuan Web Development. Saya merupakan orang yang jujur dan bertanggung jawab dengan segala hal yang saya lakukan. Oleh karena itu, saya termotivasi untuk terus mengembangkan potensi dalam diri saya ke arah yang lebih profesional dengan berbagai kesempatan yang ada."
+    },
   projects: [
     { tag: "AI", title: "Melanoma Detection Using Transfer Learning: A Comparative Study of ResNet50, EfficientNetB3, and MobileNetV2 on Dermoscopic Images", stack: "Training Model, Riset, Publish Jurnal", image: "metopen.png", link: "https://drive.google.com/file/d/1TQtw8IIYTzgAankqp2lMUInVoC1Sg8lq/view?usp=sharing" },
     { tag: "Hardware", title: "Smart Solar Tracker use PID Controller", stack: "Arduino, Sensor LDR, Motor DC, Phyton", image: "smartsolar.png", link: "https://drive.google.com/file/d/1BeML4FmaLb0tEy_ilJazfbrUUZO3qvux/view?usp=sharing" },
