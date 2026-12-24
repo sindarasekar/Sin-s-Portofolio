@@ -16,8 +16,8 @@ const DATA = {
   ],
   about: {
     title: "About Me",
-    text: "Saya mahasiswa Teknik yang suka mengeksplorasi skill baru dan kreativitas. Saya cukup berpengalaman dalam mengelola website dan mengoperasikan OBS studio sekalius sound system. Didalam kampus saya aktif beroranisasi di Himpunan FT UNNES sebagai Divisi TIK. saya memiliki hobi menggambar dan membuat ilustrasi maupun visual yang sulit dimengerti orang. Saya merupakan orang yang jujur dan bertanggung jawab dengan segala hal yang saya lakukan, Dengan banyaknya kesempatan yang ada, saya berkeinginan untuk terus menjadi pribadi yang berani mencoba dan mengembangkan diri."
-  },
+    text: "Saya Saat ini merupakan mahasiswa semester 5 dengan program studi S-1 Teknik Komputer di Universitas Negeri Semarang yang memiliki berbagai pengalaman dalam Mengelola web, Aplikasi Android, Berorganisasi dan melakukan kegiatan bisnis. Saya memiliki pemahaman mengenai PHP, JavaScript, OOP, serta pengelolaan website dan database. Pernah mengembangkan website untuk instansi pendidikan melalui proyek kerja sama dengan klien. Saya memiliki ketertarikan untuk memperdalam kemampuan Web Development. Saya merupakan orang yang jujur dan bertanggung jawab dengan segala hal yang saya lakukan. Oleh karena itu, saya termotivasi untuk terus mengembangkan potensi dalam diri saya ke arah yang lebih profesional dengan berbagai kesempatan yang ada.   
+       },
   projects: [
     { tag: "AI", title: "Melanoma Detection Using Transfer Learning: A Comparative Study of ResNet50, EfficientNetB3, and MobileNetV2 on Dermoscopic Images", stack: "Training Model, Riset, Publish Jurnal", image: "metopen.png", link: "https://drive.google.com/file/d/1TQtw8IIYTzgAankqp2lMUInVoC1Sg8lq/view?usp=sharing" },
     { tag: "Hardware", title: "Smart Solar Tracker use PID Controller", stack: "Arduino, Sensor LDR, Motor DC, Phyton", image: "smartsolar.png", link: "https://drive.google.com/file/d/1BeML4FmaLb0tEy_ilJazfbrUUZO3qvux/view?usp=sharing" },
@@ -60,25 +60,25 @@ const DATA = {
     { tag: "Pelatihan", title: "Pelatihan Entrepreneur", issuer: "B1G FAIR in collaboration with BEM FEB UNNES", date: "2025", image: "ep.png", link: "https://drive.google.com/file/d/1Lpaxu7otZJlrQrv5UbSXIs98scuQLh1C/view?usp=sharing" },
     { tag: "Penghargaan", title: "Trust Training Partners", issuer: "Microsoft Office", date: "2025", image: "microsoft.png", link: "https://drive.google.com/file/d/1DIaBYQCerHEd7HoxyEneBVcT0Hw1a6JZ/view?usp=sharing" },
     { tag: "Penghargaan", title: "International Youth Goals Singapre,Malaysia and Thailand Batch 2", issuer: "B1G FAIR in collaboration with Olpedia Education Center", date: "2025", image: "iyg.png", link: "https://drive.google.com/file/d/1qFVByK_ff28Xg6Zmge-sPuwmLo8kNw8Y/view?usp=sharing" },
-    { tag: "Panitia", title: "Sertifikat ELCO 2026", issuer: "HIMPROTE FT UNNES", date: "2026", image: "sertifelco.png", link: "" },
+    { tag: "Penghargaan", title: "Project Certificate", issuer: "Coursera", date: "2025", image: "coursera.png", link: "https://drive.google.com/file/d/1qFVByK_ff28Xg6Zmge-sPuwmLo8kNw8Y/view?usp=sharing" },
+    { tag: "Panitia", title: "Sertifikat ELCO 2026", issuer: "HIMPROTE FT UNNES", date: "2026", image: "sertifelco.png", link: "https://drive.google.com/file/d/1OZztCoXC12SHBQk6GNJsQDw20CLAsUrD/view?usp=sharing" },
     { tag: "Panitia", title: "Sertifikat Class Multimedia Skill 2026", issuer: "HIMPROTE FT UNNES", date: "2026", image: "sertifcms.png", link: "" },
     { tag: "Panitia", title: "Sertifikat Electrical Cup 2025", issuer: "HIMPROTE FT UNNES", date: "2026", image: "sertifelcup.png", link: "https://drive.google.com/file/d/1mig57XsONNvusxHU9LGC0X2n84yYLSOE/view?usp=sharing" },
-    { tag: "Panitia", title: "Sertifikat Pelatian Administrasi dan Sponsorship 2026", issuer: "HIMPROTE FT UNNES", date: "2026", image: "sertifpas.png", link: "" },
     { tag: "Panitia", title: "Sertifikat PILMAPRES 2026", issuer: "HIMPROTE FT UNNES", date: "2026", image: "sertifpilmapres.png", link: "https://drive.google.com/file/d/1kb5nq_HYQxHZJOZw1iY6bPDfJ-VXFC4A/view?usp=sharing" }
   ],
   skillsBox: { title: "Technical Skills", text: "Saya mampu mengaplikasikan ide saya dengan baik dan mengomunikasikannya melalui media informatif." },
-  skills: ["MATLAB", "Python", "Arduino", "HTML", "SQL", "PHP", "JavaScript"],
+  skills: ["MATLAB", "Python", "Android studio", "HTML", "MySQL", "PHP", "JavaScript"],
   softBox: { title: "Soft Skills", text: "Saya mampu berbicara didepan banyak orang, dan menjadi orang yang komunikatif di dalam tim. berdasarkan pengalaman berorganisasi manajemen waktu saya dinilai baik." },
-  softSkills: ["Komunikatif", "Public Speaking", "Disiplin", "Berpenampilan rapi", "Bekerja dalam Tim", "Kreativitas"],
+  softSkills: ["Komunikatif", "Public Speaking", "Disiplin", "Manajemen diri", "Bekerja dalam Tim", "Kreativitas"],
   toolsBox: { title: "Tools I Use", text: "Berikut adalah Tools yang saya gunakan untuk membantu saya bekerja." },
-  tools: ["VS Code", "MATLAB", "Arduino IDE", "HTML", "Adobe Photoshop", "GitHub", "Figma", "SQL", "Canva"],
+  tools: ["VS Code", "MATLAB", "Android Studio", "Adobe Photoshop", "GitHub", "Figma", "Canva"],
   testimonials: [
-    { photo: "", role: "Dosen", rating: "4.9", text: "Sejujurnya Kelompok kalian adalah kelompok terbaik dan paling rapi dalam penulisan, risetnya juga sudah sangat bagus sekali setara Q3 Scopus. (AI)" },
-    { photo: "", role: "Ketua Tim", rating: "5.0", text: "Kemampuan Sindara Sudah memumpuni untuk membuat sumulasi rangkaian dan cara kerjanya, ide project ini juga berasal dari sindara. (Smart Solar Tracker)" },
-    { photo: "", role: "Teman Kelompok", rating: "5.0", text: "Pas ngerjain Aplikasi, sindara orang yang sering mengajukan ide-ide kreatif dan mampu mengimplementasikannya.(Science Hub APP)" }
+    { photo: "ppstar.png", role: "Dosen", rating: "4.9", text: "Sejujurnya Kelompok kalian adalah kelompok terbaik dan paling rapi dalam penulisan, risetnya juga sudah sangat bagus sekali setara Q3 Scopus. (AI)" },
+    { photo: "ppstar.png", role: "Ketua Tim", rating: "5.0", text: "Kemampuan Sindara Sudah memumpuni untuk membuat sumulasi rangkaian dan cara kerjanya, ide project ini juga berasal dari sindara. (Smart Solar Tracker)" },
+    { photo: "ppstar.png", role: "Teman Kelompok", rating: "5.0", text: "Pas ngerjain Aplikasi, sindara orang yang sering mengajukan ide-ide kreatif dan mampu mengimplementasikannya.(Science Hub APP)" }
   ],
   contact: {
-    intro: "Jika saya diberikesempatan untuk magang di instansi sebisa mungkin saya akan menerahkan seluruh kemampuan yang saya punya untuk perusahaan dan mempelajari hal-hal baru semasa menjalankan magang. saya harap dengan diterimanya saya magang di perusahaan bapak/ibu bisa menjadi inovasi baru bagi perusahaan.",
+    intro: "Jika saya diberikesempatan untuk magang di Perusahaan Profesional sebisa mungkin saya akan menerahkan seluruh kemampuan yang saya punya untuk perusahaan dan mempelajari hal-hal baru semasa menjalankan magang. saya harap dengan diterimanya saya magang di perusahaan bapak/ibu bisa menjadi inovasi baru bagi perusahaan.",
     email: "sindarasekarhem@gmail.com",
     location: "Semarang, Jawa Tengah, Indonesia",
     message: [
