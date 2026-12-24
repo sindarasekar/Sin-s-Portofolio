@@ -21,7 +21,7 @@ const DATA = {
   projects: [
     { tag: "AI", title: "Melanoma Detection Using Transfer Learning: A Comparative Study of ResNet50, EfficientNetB3, and MobileNetV2 on Dermoscopic Images", stack: "Training Model, Riset, Publish Jurnal", image: "metopen.png", link: "https://drive.google.com/file/d/1TQtw8IIYTzgAankqp2lMUInVoC1Sg8lq/view?usp=sharing" },
     { tag: "Hardware", title: "Smart Solar Tracker use PID Controller", stack: "Arduino, Sensor LDR, Motor DC, Phyton", image: "smartsolar.png", link: "https://drive.google.com/file/d/1BeML4FmaLb0tEy_ilJazfbrUUZO3qvux/view?usp=sharing" },
-    { tag: "App", title: "SienceHub Education App", stack: "Android studio, GitHub, Kotlin, SQL", image: "Sciencehub.png", link: "https://drive.google.com/file/d/1hXYFhzf6q0hD3zh3g5ABB-GxIkPpmzJ3/view?usp=sharing" },
+    { tag: "App", title: "SienceHub Education App", stack: "Android studio, GitHub, Kotlin, SQL", image: "Sciencehub.png", link: "https://drive.google.com/file/d/1rcjsbiN9VVNTQ2mNPRq88SKzrcSZ-Kwh/view?usp=sharing" },
     { tag: "Web", title: "smpnsatujapah.sch.id", stack: "HTML, Javascript, Bisnis", image: "smpn1japah.png", link: "https://smpnsatujapah.sch.id" },
     { tag: "Jaringan Komputer", title: "Membangun Simulasi Jaringan Komputer Di Gedung D4 Fakultas Matematika Dan Ilmu Pengetahuan Alam Universitas Negeri Semarang", stack: "Analisis Gedung, Cisco treacer, Gambar Teknik", image: "jarkom.png", link: "https://drive.google.com/file/d/1dwad3QTvORkI9UUCbkJdVj7tPo57d3jL/view?usp=sharing" },
     { tag: "Hardware", title: "Smart Skin Detector for perfect cushion selection", stack: "Arduino, Sensor Warna, KNN.", image: "smartskin.png", link: "https://drive.google.com/file/d/1YpNxUBNyzHQAweitoLu_v6Smu2FuDIwM/view?usp=sharing" },
