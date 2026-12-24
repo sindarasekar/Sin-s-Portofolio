@@ -60,7 +60,7 @@ const DATA = {
     { tag: "Pelatihan", title: "Pelatihan Entrepreneur", issuer: "B1G FAIR in collaboration with BEM FEB UNNES", date: "2025", image: "ep.png", link: "https://drive.google.com/file/d/1Lpaxu7otZJlrQrv5UbSXIs98scuQLh1C/view?usp=sharing" },
     { tag: "Penghargaan", title: "Trust Training Partners", issuer: "Microsoft Office", date: "2025", image: "microsoft.png", link: "https://drive.google.com/file/d/1DIaBYQCerHEd7HoxyEneBVcT0Hw1a6JZ/view?usp=sharing" },
     { tag: "Penghargaan", title: "International Youth Goals Singapre,Malaysia and Thailand Batch 2", issuer: "B1G FAIR in collaboration with Olpedia Education Center", date: "2025", image: "iyg.png", link: "https://drive.google.com/file/d/1qFVByK_ff28Xg6Zmge-sPuwmLo8kNw8Y/view?usp=sharing" },
-    { tag: "Penghargaan", title: "Project Certificate", issuer: "Coursera", date: "2025", image: "coursera.png", link: "https://drive.google.com/file/d/1qFVByK_ff28Xg6Zmge-sPuwmLo8kNw8Y/view?usp=sharing" },
+    { tag: "Penghargaan", title: "Project Certificate", issuer: "Coursera", date: "2025", image: "coursera.png", link: "https://coursera.org/share/d34aee3f1bd6a92c8a02e44423a61396" },
     { tag: "Panitia", title: "Sertifikat ELCO 2026", issuer: "HIMPROTE FT UNNES", date: "2026", image: "sertifelco.png", link: "https://drive.google.com/file/d/1OZztCoXC12SHBQk6GNJsQDw20CLAsUrD/view?usp=sharing" },
     { tag: "Panitia", title: "Sertifikat Class Multimedia Skill 2026", issuer: "HIMPROTE FT UNNES", date: "2026", image: "sertifcms.png", link: "" },
     { tag: "Panitia", title: "Sertifikat Electrical Cup 2025", issuer: "HIMPROTE FT UNNES", date: "2026", image: "sertifelcup.png", link: "https://drive.google.com/file/d/1mig57XsONNvusxHU9LGC0X2n84yYLSOE/view?usp=sharing" },
